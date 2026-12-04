@@ -1,0 +1,14 @@
+
+[
+  {
+    "id": "CE-TEST-001",
+    "title": "Retail Space",
+    "space": "RETAIL",
+    "configuration": "CONFIGURATOR",
+    "image": "https://raw.githubusercontent.com/builddweller/builddweller-customer-experiences/main/1.JPG",
+    "images": [
+      "https://raw.githubusercontent.com/builddweller/builddweller-customer-experiences/main/1.JPG"
+    ],
+    "review": "CUSTOMER EXPERIENCES 자동 게시 연동 테스트입니다."
+  }
+]
